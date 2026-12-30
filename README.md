@@ -42,10 +42,10 @@ Find out how the store could increase sales.
 
 | Data mart | One row per | Used for |
 |---|---|---|
-| `monthly` | month | revenue, orders, average order value over time |
-| `sales_lines` | invoice line | genres, artists, countries, filters |
-| `customers` | customer | purchase recency |
-| `tracks` | track | share of unsold tracks |
+| `RevenueByMonth` | month | revenue, orders, average order value over time |
+| `Sales` | invoice line | genres, artists, countries, filters |
+| `Customers` | customer | purchase recency |
+| `Tracks` | track | share of unsold tracks |
 
 4. Designed and built the dashboard.
 
