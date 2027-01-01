@@ -2,7 +2,7 @@
 
 A two-page sales dashboard for a digital music store, built as a data analytics portfolio project.
 
-**[View the live dashboard](https://datastudio.google.com/reporting/8ffda247-6e93-4115-a668-a92858fd976c)**
+**[View the live dashboard](https://datastudio.google.com/reporting/8ffda247-6e93-4115-a668-a92858fd976c?hl=en)**
 
 ![Overview page](images/overview.png)
 
